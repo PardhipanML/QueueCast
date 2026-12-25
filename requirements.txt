@@ -1,0 +1,5 @@
+Flask>=3.0
+python-dotenv>=1.0
+# Only if you switch to MySQL (see README):  pip install mysql-connector-python
+segno>=1.5
+pycloudflared
